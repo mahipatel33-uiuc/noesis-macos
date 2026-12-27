@@ -5,6 +5,12 @@
 
 NOESIS is a Mac study app that lets students trace answers back to a course page. Import a PDF, ask about a measurement, inspect the passage it came from, then turn the topic into practice. The planner and supported calculations work offline without a model.
 
+![Choose a physics topic, start a recall session and work through the energy calculation.](demo/walkthrough.gif)
+
+*Choose a physics topic, start a recall session and work through the energy calculation. Shown with sample data.* [View a still image](demo/dashboard.png)
+
+## How it works
+
 ```mermaid
 flowchart LR
     Q[Student question] --> C{Answer path}
