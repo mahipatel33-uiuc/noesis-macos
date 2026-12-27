@@ -1,0 +1,13 @@
+.build/
+.swiftpm/
+*.app/
+.DS_Store
+
+# Local career materials and generated packages
+/Portfolio/
+*.gguf
+*.sqlite*
+.env
+.env.*
+*.p12
+*.key

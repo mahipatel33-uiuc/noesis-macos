@@ -1,0 +1,12 @@
+<plist version="1.0"><dict>
+<key>NSCalendarsWriteOnlyAccessUsageDescription</key><string>Add only deadlines you choose to your default calendar.</string>
+<key>CFBundleVersion</key><string>1</string>
+<key>CFBundleShortVersionString</key><string>1.0</string>
+<key>CFBundleURLTypes</key><array><dict><key>CFBundleURLName</key><string>local.noesis.study</string><key>CFBundleURLSchemes</key><array><string>noesis-study</string></array></dict></array>
+<key>CFBundleExecutable</key><string>Noesis</string>
+<key>CFBundleIdentifier</key><string>local.noesis.study</string>
+<key>CFBundleIconFile</key><string>NOESIS</string><key>CFBundleName</key><string>NOESIS</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>NSHighResolutionCapable</key><true/>
+</dict></plist>
