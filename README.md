@@ -7,11 +7,11 @@ NOESIS is a Mac study app that lets students trace answers back to a course page
 
 ## NOESIS demo
 
-[**Watch or download the 28-second MP4**](https://raw.githubusercontent.com/mahipatel33-uiuc/noesis-macos/main/demo/NOESIS-Demo.mp4) · [Quick walkthrough](demo/walkthrough.gif) · [Still image](demo/dashboard.png)
+[**Watch the 28-second NOESIS demo**](https://mahipatel33-uiuc.github.io/noesis-macos/) · [Open MP4](https://mahipatel33-uiuc.github.io/noesis-macos/NOESIS-Demo.mp4) · [Quick walkthrough](demo/walkthrough.gif) · [Still image](demo/dashboard.png)
 
 A physics report is due soon. Follow a student from the study queue to a practice problem, see how a hint guides the calculation, and compare the student's reasoning with the model answer.
 
-![NOESIS walkthrough showing a conservation of energy question, a hint, a 98-joule calculation in the scratchpad and the self-assessment screen](demo/NOESIS-Demo.gif)
+[![NOESIS walkthrough showing a conservation of energy question, a hint, a 98-joule calculation in the scratchpad and the self-assessment screen](demo/NOESIS-Demo.gif)](https://mahipatel33-uiuc.github.io/noesis-macos/)
 
 *Captioned walkthrough using NOESIS screens and a sample course.*
 
